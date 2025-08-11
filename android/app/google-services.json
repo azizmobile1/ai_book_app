@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019148121427",
+    "project_id": "ai-book-app-5500f",
+    "storage_bucket": "ai-book-app-5500f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019148121427:android:22c714ed23cbf865b81da6",
+        "android_client_info": {
+          "package_name": "com.example.ai_book_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDciVf-sbqYq8yKbFiu4TvTYMyMUf4KOG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
